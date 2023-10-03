@@ -2,3 +2,6 @@ RAN Configuration
 
 
 ## OsmoBTS
+
+
+## OsmoBSC
