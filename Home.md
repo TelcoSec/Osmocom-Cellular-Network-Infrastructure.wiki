@@ -1,6 +1,6 @@
 Welcome to the Osmocom-Cellular-Network-Infrastructure wiki!
 
 
-## RAN Configurations
+# RAN Configurations
 
 ## Core Configurations
